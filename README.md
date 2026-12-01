@@ -262,3 +262,7 @@ always finish a session with the DAW-off message (Step 11).
 If you try this on another unit, firmware, or distribution, please report what works and what does not (especially the
 buttons' LEDs, fast relative turns and the DAW surface modes). Include your SuperCollider version, the firmware version of the
 controller if you know it, and the output of `aconnect -l`.
+
+## License
+
+[MIT](LICENSE): the guide, the context file and the script. The Novation guide that this repository refers to is not included and is not covered by this license.
