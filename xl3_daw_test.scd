@@ -1,6 +1,6 @@
 // xl3_daw_test.scd
 // ---------------------------------------------------------------------------------------------------------------------
-// Novation Launch Control XL 3, DAW mode, from SuperCollider on Linux.
+// Novation Launch Control XL 3, DAW mode, using SuperCollider on Linux.
 // A block-by-block test script: it only sends/receives MIDI. It never boots the audio server and never makes a sound.
 //
 // HOW TO USE

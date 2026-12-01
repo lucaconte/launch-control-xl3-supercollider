@@ -1,7 +1,7 @@
-# Novation Launch Control XL 3 in DAW mode, from SuperCollider on Linux
+# Novation Launch Control XL 3 in DAW mode, using SuperCollider on Linux
 
 A step-by-step guide to using the **Novation Launch Control XL 3** as a two-way controller (relative encoders,
-fader pickup, LEDs, screen) from **SuperCollider on Linux**, plus a block-by-block test script.
+fader pickup, LEDs, screen) with **SuperCollider on Linux**, plus a block-by-block test script.
 
 > Unofficial. Not affiliated with Novation, Focusrite or the SuperCollider project. Novation and Launch Control are
 > trademarks of their owners. Everything here comes from the manufacturer's public programmer's guide **and** from tests
